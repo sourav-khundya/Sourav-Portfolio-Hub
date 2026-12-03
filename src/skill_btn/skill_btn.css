@@ -1,0 +1,8 @@
+.skill_btn{
+    width: 10rem;
+    height: 2rem;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 20px;
+    background-color: rgb(197 255 255);
+}

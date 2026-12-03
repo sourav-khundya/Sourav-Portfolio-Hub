@@ -1,0 +1,12 @@
+.available{
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+    width: 20rem;
+    height: 3rem;
+    background-color: rgb(182, 254, 182);
+    border-radius: 20px;
+    color: green;
+}

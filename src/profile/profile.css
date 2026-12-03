@@ -1,0 +1,14 @@
+.img{
+    margin-top: 20px;
+    width: 15rem;
+    height: 15rem;
+    overflow: hidden;
+    border: 2px solid black;
+    border-radius: 50%;
+    justify-self: center;
+}
+
+img{
+    width: 16rem;
+    height: 15rem;
+}
